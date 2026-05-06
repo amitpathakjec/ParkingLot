@@ -1,0 +1,42 @@
+package models;
+
+public class Operator extends BaseModel {
+    private int id;
+    private String name;
+    private int emp_id;
+
+    public Operator() {
+        super();
+    }
+
+    public Operator(String name, int emp_id) {
+        this.name = name;
+        this.emp_id = emp_id;
+    }
+
+    @Override
+    public int getId() {
+        return id;
+    }
+
+    @Override
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public int getEmp_id() {
+        return emp_id;
+    }
+
+    public void setEmp_id(int emp_id) {
+        this.emp_id = emp_id;
+    }
+}
